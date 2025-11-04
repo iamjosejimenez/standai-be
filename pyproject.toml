@@ -1,0 +1,15 @@
+[project]
+name = "standai-be"
+version = "0.1.0"
+description = "StandAI backend service"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "azure-ai-projects>=1.0.0",
+    "azure-monitor-opentelemetry>=1.8.1",
+    "fastapi[standard]>=0.121.0",
+    "openai>=2.7.1",
+    "opentelemetry-instrumentation-openai-v2>=2.1b0",
+    "pydantic>=2.12.4",
+    "pydantic-settings>=2.11.0",
+]
